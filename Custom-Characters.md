@@ -37,5 +37,13 @@ Use the variables provided to you:
 EX:
 "spr_taunt":{"images":10,"xorigin":50,"yorigin":50,"speed":1.2}
 
-## Sprites
-There are a LOT of sprites, so It would not be easy to list them all here, but I think I have something better!
+There are a LOT of sprites, so it would not be easy to list them all here, but I think I have something good enough!
+[spritedata.json](https://github.com/user-attachments/files/23659250/spritedata.json)
+A template that contains most of the sprites names formatted. All you have to do is change the variables for the sprites you add.
+If you have information in your JSON file, but not the actual spritesheet in the folder, nothing happens! No errors! so don't worry if you forget about a sprite or two.
+
+Notice that where all of your sprites go is not the same place. There are different folders for different types of sprites, use your reference!
+The main folders are player, misc, hud, rank.
+
+Bonus tip: if you want to know the name of a sprite most easily in-game, use the "monitorvar" command with the game console.
+You can use "monitorvar obj_player1:0 sprite_index" to see the spritenames as they change live.

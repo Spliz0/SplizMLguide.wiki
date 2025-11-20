@@ -6,21 +6,22 @@ In the folder of your mod, make a "characters" folder, along with a folder insid
 
 You cannot use preexisting character ID's, so the ones that you cannot use are the base game characters.
 The used ones in CU are : P (Peppino), N (Noise), G (Gustavo), V (Vigilante), D (Doise), M (Pepperman), S(Snick), MS(Mr. Stick), F(fallback).
-
+**Character ID's must be unique, but you can give your character any name you want.**
 AND, any modded characters that you don't want to mess with should also be accounted for if you are doing something similar to others. Example: I want to make my own vigilante, I should give it a UNIQUE id, If my name is James, I could make the character ID "JV" to make it work with other mods.
 ## JSON
 
 There are 2 very important files you must have in the folder of each character, **spritedata.json** and **character.json**.
 
 In **character.json** you will fill it with a bunch of smaller information about the character. Mainly the following values:
-* "name": The actual name your character will be referenced as by the game. **Character ID's must be unique, but you can give your character any name you want.** EXAMPLE: You hurt {name} 10 times! text.
+* "name": The actual name your character will be referenced as by the game.  EXAMPLE: You hurt {name} 10 times! text.
 * "default_palette": The default set of colors your character uses, determined by the spr_palette sprite you give your character. Usually 1.
 * "color_array": The set of colors that will change from your character for patterns, determined by spr_palette Can be up to 4 different ones.
 * "dresser_color_y": The position of the color on your spr_palette that you want to appear on the rows of little squares in the dresser. Try to pick the one that represents the changing colors of the palettes. EX: shirt colors
 * "dresser_mixing_color_y": The position of the color on your spr_palette that will appear on the squares when MIXING palettes (holding shift). Try to pick the one that changes the second color. EX: skin tones, extra clothes like shoes.
 * "mixable_palettes": explains itself.
 * "excluded_palettes": palettes you don't want to appear in the dresser. Usually if they have something to do with code, like if you want to make them unlockable or if it goes with a pattern sprite.
-* "sounds: multiple values inside of it can be set to FMOD sound effect paths, to change the sound effects related to the character.
+* "sounds": multiple values inside of it can be set to FMOD sound effect paths, to change the sound effects related to the character.
+
 Example: 
 {
  "taunt": "event:/mything/sfx/tauntthing",
@@ -34,7 +35,7 @@ Use the variables provided to you:
 * "xorigin": the x-plane offset of the sprite, aka left and right. Generally, more x means the sprite appears more right when the player faces right.
 * "yorigin": the y-plane offset of the sprite, aka up and down. Generally, more y means the sprite appears more down.
 * "speed": the speed of the sprite as a percentage compared to the default speed. 
-EX:
+Example:
 "spr_taunt":{"images":10,"xorigin":50,"yorigin":50,"speed":1.2}
 
 There are a LOT of sprites, so it would not be easy to list them all here, but I think I have something good enough!
@@ -47,3 +48,9 @@ The main folders are player, misc, hud, rank.
 
 Bonus tip: if you want to know the name of a sprite most easily in-game, use the "monitorvar" command with the game console.
 You can use "monitorvar obj_player1:0 sprite_index" to see the spritenames as they change live.
+
+## Dresser
+The next part is less painful, and more creative hopefully.
+If you add the basics of your character correctly, they should be added to the in-game dresser automatically. But that doesn't mean you are good to go of course. The dresser text for palettes (and patterns) needs to be added using a lang file.
+Using your character ID, the game will automatically tell you what key it needs to get the descriptions for your palettes, usually dresser_{characterID}_{number}. Patterns will do the same, though they are more flexible since you can set the name key yourself.
+Remember that Palettes 2, 12, 13, and 14 are not meant to be added to the dresser, so do not have descriptions.

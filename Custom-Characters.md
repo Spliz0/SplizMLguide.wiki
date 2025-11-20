@@ -29,6 +29,13 @@ Example:
 
 In **spritedata.json**, you must fill it with many values indicating sprite information. 
 Most details can be seen by looking at other mods for reference or using the debug console "var" command to look up sprite names. Follow the format other mods use, and your text editor can help catch any mistakes.
-
+Use the variables provided to you:
+* "images": self explanatory, the count of images that spritesheet has
+* "xorigin": the x-plane offset of the sprite, aka left and right. Generally, more x means the sprite appears more right when the player faces right.
+* "yorigin": the y-plane offset of the sprite, aka up and down. Generally, more y means the sprite appears more down.
+* "speed": the speed of the sprite as a percentage compared to the default speed. 
+EX:
+"spr_taunt":{"images":10,"xorigin":50,"yorigin":50,"speed":1.2}
 
 ## Sprites
+There are a LOT of sprites, so It would not be easy to list them all here, but I think I have something better!

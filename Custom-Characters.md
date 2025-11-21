@@ -50,7 +50,8 @@ Bonus tip: if you want to know the name of a sprite most easily in-game, use the
 You can use "monitorvar obj_player1:0 sprite_index" to see the spritenames as they change live.
 
 ## Dresser
-The next part is less painful, and more creative hopefully.
 If you add the basics of your character correctly, they should be added to the in-game dresser automatically. But that doesn't mean you are good to go of course. The dresser text for palettes (and patterns) needs to be added using a lang file.
-Using your character ID, the game will automatically tell you what key it needs to get the descriptions for your palettes, usually dresser_{characterID}_{number}. Patterns will do the same, though they are more flexible since you can set the name key yourself.
-Remember that Palettes 2, 12, 13, and 14 are not meant to be added to the dresser, so do not have descriptions.
+
+Using your character ID, the game will automatically tell you what key it needs to get the descriptions for your palettes, usually dresser_{characterID}_{number}. Patterns will do the same, though they are more flexible since you do set the name key yourself.
+
+Remember that Palettes 2, 12, 13, and 14 are not meant to be added to the dresser, so they don't have descriptions.

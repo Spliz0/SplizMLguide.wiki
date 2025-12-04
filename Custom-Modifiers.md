@@ -1,6 +1,6 @@
-Creating level Modifiers can be very interesting and requires good setup, but is the least documented type of mod. Here's what you need.
+Creating level Modifiers can be very interesting and requires good setup, but it's the least documented type of mod. Here's what you need.
 
-For the examples I will be pretending to create a modifier called "BoomMode".
+For the examples here I will be pretending to create a modifier called "BoomMode".
 
 # Init
 When decided on your modifier name, just add it to the MODIFIERS list (struct) in your init.gml file, predisabled.
@@ -48,13 +48,15 @@ EX:
 
 
 ## modifier/menu
-Finally, adding it to the menu so you can use it.
-Before adding it, you can run checks in the hook like if you don't want the modifier to appear in the tutorial or another weird level you don't want account for. 
+Finally, adding it to the actual modifiers menu so you can use it.
+When adding it, you can run checks in the hook like if you don't want the modifier to appear in the tutorial, tricky treat, or another weird level it might not work in. 
 
-But to actuallly add it in, you can use the add_modifier() function with the following parts:
+But to actually add it in, you can use the add_modifier() function with the following parameters:
 * "Name": the name, should be the same as the variable you set in the init file.
 * "Colour": a 6 digit/character HEX color code, the color associated with your modifier, and the modifier menu background will shift to this color when previewing it.
-* "Draw Function": an actual code method that allows you to set code that will run when previewing your modifier, so that you can show the player something about how your modifier works. You can use the premade variable "val" to check if your modifier is selected to show something different when it's toggled. You can also use "width" and "height" to draw sprites and text relative to the preview box.
+* "Draw Function": an actual code method that allows you to set the code that will run when previewing your modifier, so that you can show the player something about how your modifier works. 
+
+You can use the premade variable "val" to check if your modifier is selected to show something different when it's toggled. You can also use "width" and "height" to draw sprites and text relative to the preview box.
 
 EX:
 
@@ -64,7 +66,7 @@ EX:
     static elapsed = 0;
     elapsed += 0.35;
     
-    draw_sprite(global.spr_BoomExplosion,elapsed, width/2, height/2) 
+    draw_sprite(global.spr_BoomExplosion, elapsed, width/2, height/2) 
     // This places it in the center of the preview frame and animated based on the elapsed variable, modifier will not show for the tutorial
 
     });

@@ -15,6 +15,6 @@ Example: In a file I can add these two values to give Pizzelle a name in the cha
 
 `dresser_PZ3 = "Painter Delight"`
 
-A basic template with some instructions can be found [here](https://github.com/Spliz0/SplizMLguide/blob/main/assets/templates/english-template.txt)
+A basic template with some instructions can be found [here](https://github.com/user-attachments/files/23936944/english-template.txt).
 
-To use lang in your code, use the lang_get_value(string) function to use the key to get the string of text you want, which will change based on the user's language.
+To use lang in your code, use the lang_get_value(string) function to use a key to get the string of text you want, which will change based on the user's language.

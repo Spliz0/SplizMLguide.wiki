@@ -1,8 +1,9 @@
-Hooks are the main way of "inserting" code into the game. Allowing you to stop overwrite, and modify how parts of the game work easily and efficiently.
+Hooks are the main way of "inserting" code into the game. Allowing you to stop, overwrite, and modify how parts of the game work,most easily and efficiently.
 
-In your mod folder, you will have branching paths for all of your hooks.
+In your mods' folder, you will have a folder system for all of your hooks.
+
 Their capabilities are a lot, and I cannot explain it in this wiki without cluttering it all up or having massive pages. I decided to instead make a practical approach of having 
-a folder which would serve the purpose of showing you what a hooks folder would look like, and you can explore it to see every hook available to you, with an explanation and example so that you can use them.
+a folder which would serve the purpose of showing you what a hooks folder would look like, and you can explore it to see every hook available to you, with an explanation and example.
 
 
 [You can get the Reference/Template here.](https://github.com/user-attachments/files/24133910/hookTemplates.zip)

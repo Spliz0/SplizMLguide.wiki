@@ -5,14 +5,14 @@ For the game to detect and process any mod properly, you need to make a couple o
 
 It could look like this:
 
-``{
-"name": "MyMod",
-"blurb":"Here's my mod!",
-"desc":"Adds this thing and that thing, and my favorite thing!",
-"author":"me, or not",
-"version":"version IDK"
-}``
-* **saveData.ini** : save file for registering if the mod is enabled.
+    {
+    "name": "MyMod",
+    "blurb":"Here's my mod!",
+    "desc":"Adds this thing and that thing, and my favorite thing!",
+    "author":"me, or not",
+    "version":"version IDK"
+    }
+* **saveData.ini** : a save file that will register at minimum if the mod is enabled so that the game can load it on restart.
 
 
 ***
@@ -28,12 +28,12 @@ For English, you would need to add
 and it's the same for other languages, such as CU's built in spanish, you would use
 `lang = "spa"`
 
-Example: In a file I can add these two values to give Pizzelle a name in the character select menu, and give them a name for their first new palette.
+Example: In a file I can add these values to give Pizzelle a name in the character select menu, and give them a name for their first new palette.
 "dresser_PZ1" is a key, and "Pizzelle" would be it's value.
 
-`dresser_PZ1 = "Pizzelle"`
-
-`dresser_PZ3 = "Painter Delight"`
+    lang = "en"
+    dresser_PZ1 = "Pizzelle"
+    dresser_PZ3 = "Painter Delight"
 
 A basic template with some instructions can be found [here](https://github.com/user-attachments/files/23936944/english-template.txt).
 

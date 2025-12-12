@@ -4,6 +4,7 @@ To create a custom object, make a folder inside of your mods' main folder, and i
 
 Custom objects can be created by your code directly by name, but when in the game all of them will be presented as obj_mod_object. That is the key to knowing what is modded and what is not. 
 
+### Referencing Mod Objects
 **This is ESSENTIAL to know. You CANNOT reference your objects directly by name after you create them.**
 This means you cannot use something like "if instance_exists()".
 
@@ -16,7 +17,9 @@ Example:
 
 You can use this to reference an important object you will call on a lot in your code, but of course this method only works best for controller objects. Controller objects are spawned once and used to run code for the rest of the mod's duration outside of hooks. If you don't have a controller object, your mod can't run it's code outside of hooks.
 
-### What can I add to objects?
-Any kind of event code that you can normally add using Gamemaker Live can be added to your custom object.
-Look up the GML guide to get into the specifics of that.
-You can also add a mask for the object using just "mask" instead of mask_index for the object.
+### Code
+Any kind of event code that you can normally add using Gamemaker Live can be added to your custom object in separate .gml files.
+Examples are create, cleanup, destroy, alarm0 through 12, and roomstart. 
+Look up the actual general GML guide to get into the specifics of all you can add and do.
+
+You can also add a mask for the object using just a "mask" variable instead of mask_index for that object.

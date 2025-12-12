@@ -4,7 +4,7 @@ It is HIGHLY recommended to use another character mod as reference, but here is 
 ## Character ID
 In the folder of your mod, make a "characters" folder, along with a folder inside of that. The folder inside will be the "ID" of your character. This is how it will be referenced by the game's code, and you later on, so make it have something to do with your character's unique name.
 
-You cannot use preexisting character ID's, so the ones that you cannot use are the base game characters.
+**You cannot use preexisting character ID's**, so the ones that you cannot use are the base game characters.
 The used ones in CU are : P (Peppino), N (Noise), G (Gustavo), V (Vigilante), D (Doise), M (Pepperman), S(Snick), MS(Mr. Stick), F(fallback).
 **Character ID's must be unique, but you can give your character any name you want.**
 AND, any modded characters that you don't want to mess with should also be accounted for if you are doing something similar to others. 
@@ -28,12 +28,13 @@ In **character.json** you will fill it with a bunch of smaller information about
 * "mixable_palettes": explains itself.
 * "excluded_palettes": palettes you don't want to appear in the dresser. Usually if they have something to do with code, like if you want to make them unlockable or if it goes with a pattern sprite.
 * "sounds": multiple values inside of it can be set to FMOD sound effect paths, to change the sound effects related to the character.
+
 Example: 
 
-``{
- "taunt": "event:/mything/sfx/tauntthing",
- "supertaunt": "event:/mything/sfx/supertauntidk"
-}``
+    {
+     "taunt": "event:/mything/sfx/tauntthing",
+     "supertaunt": "event:/mything/sfx/supertauntidk"
+    }
 
 In **spritedata.json**, you must fill it with many values indicating sprite information. 
 Most details can be seen by looking at other mods for reference or using the debug console "var" command to look up sprite names. Follow the format other mods use, and your text editor can help catch any mistakes.
@@ -42,13 +43,17 @@ Use the variables provided to you:
 * "xorigin": the x-plane offset of the sprite, aka left and right. Generally, more x means the sprite appears more right when the player faces right.
 * "yorigin": the y-plane offset of the sprite, aka up and down. Generally, more y means the sprite appears more down.
 * "speed": the speed of the sprite as a percentage compared to the default speed. 
-Example:
-``"spr_taunt":{"images":10,"xorigin":50,"yorigin":50,"speed":1.2}``
 
-There are a LOT of sprites, so it would not be easy to list them all here, but I have a partial solution 
-[here](https://github.com/user-attachments/files/23659250/spritedata.json)
-A template that contains most of the sprites names formatted. All you have to do is change the variables for the sprites you add.
+Example:
+
+    "spr_taunt":{"images":10,"xorigin":50,"yorigin":50,"speed":1.2}
+
+There are a LOT of sprites, so it would not be easy to list them all here, but I have a partial solution as a template that contains most of the sprites names formatted. All you have to do is change the variables for the sprites you add.
+
+[You can get the template here.](https://github.com/user-attachments/files/23659250/spritedata.json)
+
 If you have information in your JSON file, but not the actual spritesheet in the folder, nothing happens! No errors! so don't worry if you forget about a sprite or two.
+
 
 Notice that where all of your sprites go is not the same place. There are different folders for different types of sprites, use your reference!
 The main folders are player, misc, hud, rank.

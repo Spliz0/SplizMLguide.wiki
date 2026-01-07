@@ -5,7 +5,7 @@ It is HIGHLY recommended to use another character mod as reference, but here is 
 In the folder of your mod, make a "characters" folder, along with a folder inside of that. The folder inside will be the "ID" of your character. This is how it will be referenced by the game's code, and you later on, so make it have something to do with your character's unique name.
 
 **You cannot use preexisting character ID's**, so the ones that you cannot use are the base game characters.
-The used ones in CU are : P (Peppino), N (Noise), G (Gustavo), V (Vigilante), D (Doise), M (Pepperman), S(Snick), MS(Mr. Stick), F(fallback).
+The used ones in CU are : P (Peppino), N (Noise), G (Gustavo), V (Vigilante), D (Doise), M (Pepperman), S(Snick), MS(Mr. Stick)
 **Character ID's must be unique, but you can give your character any name you want.**
 AND, any modded characters that you don't want to mess with should also be accounted for if you are doing something similar to others. 
 

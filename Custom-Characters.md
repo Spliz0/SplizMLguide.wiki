@@ -22,7 +22,7 @@ There are 2 very important files you must have in the folder of each character, 
 In **character.json** you will fill it with a bunch of smaller information about the character. Mainly the following values:
 * "name": The actual name your character will be referenced as by the game.  EXAMPLE: You hurt {name} 10 times! text.
 * "default_palette": The default set of colors your character uses, determined by the spr_palette sprite you give your character. Usually 1.
-* "color_array": The set of colors that will change from your character for patterns, determined by spr_palette Can be up to 4 different ones.
+* "color_array": The set of colors that will change from your character for patterns, determined by spr_palette. Can be up to 4 different ones.
 * "dresser_color_y": The position of the color on your spr_palette that you want to appear on the rows of little squares in the dresser. Try to pick the one that represents the changing colors of the palettes. EX: shirt colors
 * "dresser_mixing_color_y": The position of the color on your spr_palette that will appear on the squares when MIXING palettes (holding shift). Try to pick the one that changes the second color. EX: skin tones, extra clothes like shoes.
 * "mixable_palettes": explains itself.
@@ -42,13 +42,13 @@ Use the variables provided to you:
 * "images": self explanatory, the count of images that spritesheet has. Can be a skipped step if you are using a GIF sprite.
 * "xorigin": the x-plane offset of the sprite, aka left and right. Generally, more x means the sprite appears more right when the player faces right.
 * "yorigin": the y-plane offset of the sprite, aka up and down. Generally, more y means the sprite appears more down.
-* "speed": the speed of the sprite as a percentage compared to the default speed. 
+* "speed": the speed of the sprite as a multiplier compared to the default speed. 
 
 Example:
 
     "spr_taunt":{"images":10,"xorigin":50,"yorigin":50,"speed":1.2}
 
-There are a LOT of sprites, so it would not be easy to list them all here, but I have a partial solution as a template that contains most of the sprites names formatted. All you have to do is change the variables for the sprites you add.
+There are a LOT of sprites, so it would not be easy to list them all here, but I have a partial solution as a template that contains most of the sprites names formatted. All you have to do is change the variables for the sprites that you add.
 
 [You can get the template here.](https://github.com/user-attachments/files/23659250/spritedata.json)
 
@@ -56,7 +56,7 @@ If you have information in your JSON file, but not the actual spritesheet in the
 
 
 Notice that where all of your sprites go is not the same place. There are different folders for different types of sprites, use your reference!
-The main folders are player, misc, hud, rank.
+The main folders are called player, misc, hud, rank.
 All player-related sprites go to player, TV sprites and head sprites(old HUD style) go in the hud folder, ranks go in rank, things like the boombox, pizzatime text, and escape pointers go in misc.
 
 Bonus tip: if you want to know the name of a player sprite most easily in-game, use the "monitorvar" command with the game console.

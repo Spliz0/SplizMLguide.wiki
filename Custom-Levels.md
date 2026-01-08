@@ -1,0 +1,1 @@
+Proper Custom Levels to the game are possible but difficult to get working. It is possible to create new rooms and manually add all of their objects, but it is WAY more effort than it's worth. Since CYOP is ingrained into ML+, it is the best alternative by default. You can create levels in CYOP and add custom mechanics through mod objects in the modloader.

@@ -48,7 +48,7 @@ Example:
 
     "spr_taunt":{"images":10,"xorigin":50,"yorigin":50,"speed":1.2}
 
-There are a LOT of sprites, so it would not be easy to list them all here, but I have a partial solution as a template that contains most of the sprites names formatted. All you have to do is change the variables for the sprites that you add.
+There are a whopping **530 sprites that can be changed using the spritedata.json file alone!** But I took the time to list and somewhat organize them into 1 file that you can copy and use as a template.
 
 [You can get the template here.](https://github.com/user-attachments/files/25696516/spritedata.json)
 
@@ -57,7 +57,7 @@ If you have information in your JSON file, but not the actual spritesheet in the
 
 
 Notice that where all of your sprites go is not the same place. There are different folders for different types of sprites, use your reference!
-The main folders are called player, misc, hud, rank.
+The main folders are called player, misc, collectables, hud, and rank.
 All player-related sprites go to player, TV sprites and head sprites(old HUD style) go in the hud folder, ranks go in rank, things like the boombox, pizzatime text, and escape pointers go in misc.
 
 Bonus tip: if you want to know the name of a player sprite most easily in-game, use the "monitorvar" command with the game console.

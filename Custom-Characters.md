@@ -50,7 +50,8 @@ Example:
 
 There are a LOT of sprites, so it would not be easy to list them all here, but I have a partial solution as a template that contains most of the sprites names formatted. All you have to do is change the variables for the sprites that you add.
 
-[You can get the template here.](https://github.com/user-attachments/files/23659250/spritedata.json)
+[You can get the template here.](https://github.com/user-attachments/files/25696516/spritedata.json)
+
 
 If you have information in your JSON file, but not the actual spritesheet in the folder, nothing happens! No errors! so don't worry if you forget about a sprite or two.
 

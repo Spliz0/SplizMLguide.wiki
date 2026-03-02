@@ -12,7 +12,7 @@ Apart from that, here are some basics of hooks.
 ***
 
 ### What are hooks exactly?
-- Hooks are snippets of code that do not run until called, so it is okay to use variables in them that won't be set up initially.
+- Hooks are snippets of code that do not run until called, so it is okay to use variables in them that won't be set up when the game starts.
 
 ### How do they work?
 - Hooks are loaded by a function run inside of objects, so that means you can check and modify variables inside of that object when your hook is used.
@@ -22,4 +22,4 @@ Take player/prestate as an example. The hook runs inside of the player object, s
 
 - Whenever there is something you want to do, always check if there is a hook for it first that can apply to it. Such as spawning something when pizzaface is dead, you can start it up in the pizzaface/destroy hook.
 
-- Modded Hooks are possible. What that means is you can create your own hooks that affect YOUR mod! I will write about the process soon. Generally, any mods with their own hooks will have documentation about them included.
+- Modded Hooks are possible. What that means is you can create your own hooks that affect YOUR mod! It only has extremely nich uses though. Generally, any mods with their own hooks will have documentation about them included.

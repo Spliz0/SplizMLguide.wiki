@@ -2,7 +2,7 @@
 The goal of the guide is to be **easy to use for those with little knowledge of modding at all**, _**BUT**_ still helpful to those with decent knowledge as well.
 
 
-
+Each page breaks down a subject specifically, and may contain an example file to help, you can also check the repository for copies of those examples.
 
 ***
 To make a mod, your minimum requirements are not difficult. Just the game, and any assets you want to place into the game.

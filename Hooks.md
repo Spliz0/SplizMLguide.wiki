@@ -6,7 +6,7 @@ Their capabilities are a lot, and I cannot explain it in this wiki without clutt
 a folder which would serve the purpose of showing you what a hooks folder would look like, and you can explore it to see every hook available to you, with an explanation and example.
 
 
-[You can get the Reference/Template here.](https://github.com/user-attachments/files/24133910/hookTemplates.zip)
+[You can get the Reference/Template here.](https://github.com/Spliz0/SplizMLguide/blob/main/assets/templates/hookTemplates.zip)
 
 Apart from that, here are some basics of hooks.
 ***

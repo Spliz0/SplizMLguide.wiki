@@ -1,18 +1,18 @@
 # Mod Structure
 For the game to detect and process any mod properly, you need to make a couple of specific files if you are making it.
-* **init.gml** : a file for code that will run when the mod is enabled(or when the game starts with the mod pre-enabled). In many versions of Modloader+, the game will fail to load your mod at all if you do not add this file. At least create it, even if to leave it empty.
+* **init.gml** : a file for code that will run when the mod is enabled(or when the game starts with the mod pre-enabled). In many versions of Modloader+, the game will fail to load your mod at all if you do not add this file. At least create it, even if you will leave it empty.
 * **mod.json** : a file for text that will hold information on your mod for the in-game mod list. The game needs this info to differentiate it from other mods.
 
-It could look like this:
+It should often look like this:
 
     {
     "name": "MyMod",
-    "blurb":"Here's my mod!",
-    "desc":"Adds this thing and that thing, and my favorite thing!",
-    "author":"me, or not",
-    "version":"version IDK"
+    "blurb": "Here's my mod!",
+    "desc": "Adds this music thing and that other cool thing, but mainly my favorite thing!",
+    "author": "me, or not",
+    "version": "version IDK"
     }
-* **saveData.ini** : a save file that will register at minimum if the mod is enabled so that the game can load it on restart.
+* **saveData.ini** : a save file that will register at minimum if the mod is enabled so that the game can load it on restart. It will also be necessary for storing data when the game stops.
 
 
 ***

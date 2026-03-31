@@ -3,8 +3,8 @@ Creating level Modifiers can be very interesting and requires good setup, but it
 For the examples here I will be pretending to create a modifier called "BoomMode".
 
 # Init
-When decided on your modifier name, just add it to the MODIFIERS list (struct) in your init.gml file, predisabled.
-Also add any sprites to wherever you want for the modifier Icons that you will be using. You can add them all into one sprite if you want, if you have multiple.
+When decided on your modifier name, just add it to the MODIFIERS struct by using your init.gml file, predisabled.
+Also add any sprites if you want for the modifier Icons that you will be using. You can add them all into one sprite if you want, if you have multiple.
 
 EX:
 
@@ -18,7 +18,7 @@ EX:
 Plenty of hooks will be able to help your modifier work and look best.
 
 ## modifier/geticon
-Check for the name of the modifier, and return a sprite and the image from it you want to be the icon for that modifier. (Remember to start from 0)
+Check for the name of the modifier, and return a sprite and the image from it you want to be the icon for that modifier. (Remember to start from 0) This returned image will be what shows on the modifier select, titlecard, and pause menu.
 
 EX:
 
@@ -32,7 +32,7 @@ EX:
     }
 
 ## modifier/reset
-When all of the modifiers are reset to 0, you will need to foolproof and set yours as well. Disable your modifier when exiting a level and you can do any setup you need to do to for the modifier being disabled like destroying/disabling objects or changing sprites. You can also do anything that happens when actually restarting the level as well ofc.
+When all of the modifiers are reset to 0, you will need to foolproof and set yours as well. Disable your modifier when exiting a level and you can do any setup you need to do to for the modifier being disabled like destroying/disabling objects or changing sprites. You can also do anything that happens when actually restarting the level as well of course.
 
 EX:
 
@@ -49,7 +49,9 @@ EX:
 
 ## modifier/menu
 Finally, adding it to the actual modifiers menu so you can use it.
-When adding it, you can run checks in the hook like if you don't want the modifier to appear in the tutorial, tricky treat, or another weird level it might not work in. 
+When adding it, you can run checks in the hook.
+
+For example: If you don't want the modifier to appear in the tutorial, tricky treat, or another weird level it might not work in. 
 
 But to actually add it in, you can use the add_modifier() function with the following parameters:
 * "Name": the name, should be the same as the variable you set in the init file.
@@ -67,6 +69,6 @@ EX:
     elapsed += 0.35;
     
     draw_sprite(global.spr_BoomExplosion, elapsed, width/2, height/2) 
-    // This places it in the center of the preview frame and animated based on the elapsed variable, modifier will not show for the tutorial
+    // This places it in the center of the preview frame and animated based on the "elapsed" variable, modifier will not show for the tutorial
 
     });
